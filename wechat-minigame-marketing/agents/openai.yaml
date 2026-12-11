@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小游戏运营素材"
+  short_description: "按微信规范生成小游戏封面、三张竖版推广图、横版图和视频，并自动校验打包"
+  default_prompt: "使用 $wechat-minigame-marketing，为当前小游戏一键生成微信运营上架素材，按规范检查并打包。"
